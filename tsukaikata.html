@@ -6,7 +6,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'none'; font-src 'none'; connect-src 'none'; media-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'none'; form-action 'none'; base-uri 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>台本の書き方｜台本たてがき</title>
+<title>使い方｜台本たてがき</title>
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#efe9e4,#1b1416);--panel:light-dark(#fff,#2a2023);--ink:light-dark(#1d1416,#f3ecee);--sub:light-dark(#6b5c60,#bba9ae);--line:light-dark(#d8ccc6,#4a3a3f);--red:#8e1d2c;--gold:#e9b949;--code:light-dark(#f6f1ee,#211a1c)}
 *{box-sizing:border-box;min-width:0}
@@ -17,7 +17,8 @@ header h1{margin:0;font-size:22px;line-height:1.2}
 header nav{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:6px;font-size:14px}
 header a{color:#fff}
 main{max-width:720px;margin:0 auto;padding:12px 16px 40px}
-h2{font-size:18px;margin:26px 0 8px;padding-left:10px;border-left:5px solid var(--red);scroll-margin-top:90px}
+h2{font-size:19px;margin:28px 0 8px;padding-left:10px;border-left:5px solid var(--red);scroll-margin-top:90px}
+h3{font-size:16px;margin:20px 0 6px;scroll-margin-top:90px}
 p{margin:6px 0}
 .lead{color:var(--sub);font-size:15px}
 .rule{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:8px 0}
@@ -26,10 +27,12 @@ p{margin:6px 0}
 code,pre{font-family:"BIZ UDGothic","Noto Sans Mono CJK JP","Noto Sans CJK JP","Yu Gothic",monospace}
 code{background:var(--code);border:1px solid var(--line);border-radius:4px;padding:1px 5px;white-space:pre-wrap}
 .ex{display:block;margin-top:4px;padding:4px 8px}
-ul{padding-left:1.3em;margin:6px 0}
-li{margin:4px 0}
+ul,ol{padding-left:1.4em;margin:6px 0}
+li{margin:5px 0}
+.ui{font-weight:700;white-space:nowrap}
 pre{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px;margin:8px 0;white-space:pre-wrap;font-size:15px;line-height:1.7}
-button,.btn{font:inherit;font-size:15px;min-height:44px;padding:8px 16px;border-radius:8px;border:1px solid var(--red);background:var(--red);color:#fff;cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
+.note{background:var(--panel);border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:8px;padding:10px 12px;margin:10px 0;font-size:15px}
+button{font:inherit;font-size:15px;min-height:44px;padding:8px 16px;border-radius:8px;border:1px solid var(--red);background:var(--red);color:#fff;cursor:pointer}
 button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 #copied{color:var(--sub);font-size:14px;margin-left:8px}
 .back{margin-top:28px}
@@ -38,18 +41,43 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
 </head>
 <body>
 <header>
-  <h1>台本の書き方</h1>
+  <h1>台本たてがきの使い方</h1>
   <nav aria-label="このページの中">
-    <a href="#kimari">4つの決まり</a>
+    <a href="#nagare">流れ</a>
+    <a href="#henkan">変換のしかた</a>
+    <a href="#kimari">書き方の決まり</a>
     <a href="#hyoshi">表紙と配役表</a>
     <a href="#mayoi">迷いやすいところ</a>
     <a href="#mihon">見本</a>
   </nav>
 </header>
 <main>
-  <p class="lead">Googleドキュメントに横書きで書きます。行の頭を見れば、その行が何かわかるように書いてください。番号や欄の位置は変換のときに自動でつきます。</p>
+  <p class="lead">台本はGoogleドキュメントに横書きで書きます。決まりどおりに書いた文章を変換ページに貼ると、舞台転換・音響・照明・番号・配役の欄がある縦書きの台本（PDF）になります。台詞の番号や欄の位置合わせは自動で行うので、書く人は話の中身に集中してください。</p>
 
-  <h2 id="kimari">4つの決まり</h2>
+  <h2 id="nagare">流れ</h2>
+  <ol>
+    <li>書く人が、Googleドキュメントに台詞・ト書き・場面転換を書きます。照明・音響は空けておいてかまいません。</li>
+    <li>照明係・音響係が、きっかけの場所に【照明】【音響】の行を足します。</li>
+    <li>できあがった文章を変換ページに貼り、縦書きの台本（PDF）にして全員に配ります。</li>
+  </ol>
+  <p>直したいところが出たら、ドキュメントを直して、もう一度変換します。</p>
+
+  <h2 id="henkan">変換のしかた</h2>
+  <ol>
+    <li>台本のドキュメントで、文章をすべて選んでコピーします（<span class="ui">Ctrl＋A</span> のあと <span class="ui">Ctrl＋C</span>）。</li>
+    <li>変換ページの「台本の本文」の枠に貼り付けます（<span class="ui">Ctrl＋V</span>）。もとから入っている見本は、<span class="ui">入力を消す</span> で消してから貼ります。</li>
+    <li>右側に縦書きの台本が出ます。用紙をB5かA4から選びます。表紙と配役表が要らないときは、チェックを外します。</li>
+    <li><span class="ui">印刷・PDFで保存</span> を押します。印刷の画面で送信先を「PDFに保存」にすると、PDFができます。</li>
+  </ol>
+  <ul>
+    <li>決まりに合わない行があると、ボタンの下に注意が出て、縦書きの紙面のその行に赤い色がつきます。ドキュメントを直して貼り直してください。赤い色は印刷されません。</li>
+    <li>台本をテキストファイル（.txt）で持っているときは、<span class="ui">テキストを読み込む</span> でも入れられます。</li>
+    <li>試しに使ってみるときは、<span class="ui">見本を入れる</span> を押してください。</li>
+  </ul>
+  <div class="note">貼った台本は、その画面の中だけで組み直します。どこにも送らず、保存もしません。画面を閉じると消えるので、書き直しはいつもGoogleドキュメントのほうで行ってください。</div>
+
+  <h2 id="kimari">書き方の決まり</h2>
+  <p>決まりは4つです。行の頭を見れば、その行が何かわかるように書きます。</p>
   <div class="rule"><b>台詞</b><p>名前「台詞」。1つの台詞は1行で書き、途中で改行しません。</p><code class="ex">ハル「傘、持ってくるの忘れた」</code></div>
   <div class="rule"><b>ト書き</b><p>行の頭に ◎ をつけます。</p><code class="ex">◎ハルが窓の外を見る</code></div>
   <div class="rule"><b>場面転換</b><p>行の頭に丸数字。後ろに場所を書いてもかまいません。</p><code class="ex">① 放課後の部室</code></div>
@@ -60,7 +88,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
     <li>行と行の間に空いた行があってもかまいません。</li>
   </ul>
 
-  <h2 id="hyoshi">表紙と配役表</h2>
+  <h3 id="hyoshi">表紙と配役表</h3>
   <p>台本の最初に、1人1行で書きます。これが表紙と配役表のページになります。</p>
   <div class="rule"><b>題名</b><code class="ex">題名：雨の日の部室</code></div>
   <div class="rule"><b>作者</b><code class="ex">作：青木</code></div>
@@ -72,7 +100,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
     <li>スタッフを1行も書かないと、演出・演出助手・舞台監督・照明・音響・大道具・小道具・衣装が並びます。</li>
   </ul>
 
-  <h2 id="mayoi">迷いやすいところ</h2>
+  <h3 id="mayoi">迷いやすいところ</h3>
   <ul>
     <li>二人以上が同時に話すときは、名前を＆でつなぎます。<code>ハル＆ソラ「せーの！」</code>　全員なら <code>全員「……」</code></li>
     <li>台詞の途中の動きは、台詞の中に（　）で書きます。<code>ハル「見てない。（ため息をつく）走って帰ろうかな」</code></li>
@@ -81,7 +109,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
     <li>幕の上げ下げや転換の作業は、ト書きとして ◎ で書きます。<code>◎幕が上がる</code></li>
   </ul>
 
-  <h2 id="mihon">見本</h2>
+  <h3 id="mihon">見本</h3>
   <p>この形で書いた短い場面です。コピーしてドキュメントに貼り、書き換えて使ってもかまいません。</p>
   <pre id="sample">題名：雨の日の部室
 作：青木

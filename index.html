@@ -33,6 +33,7 @@ button.go{background:var(--red);color:#fff;border-color:var(--red);font-weight:7
 button:focus-visible,.file:focus-within,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .file input{position:absolute;opacity:0;width:1px;height:1px}
 .guide{border-bottom:1px solid var(--line);padding-bottom:12px}
+.guide .tab{font-size:13px;color:var(--sub)}
 a.lnk{font-size:15px;min-height:44px;padding:8px 16px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink);display:inline-flex;align-items:center;text-decoration:none}
 a.lnk:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 #stat,#safe{font-size:14px;color:var(--sub);margin:0}
@@ -84,8 +85,7 @@ details code{font-family:"BIZ UDGothic","Noto Sans Mono CJK JP",monospace;backgr
 <main>
   <aside>
     <div class="row guide">
-      <a class="lnk" id="guidetab" href="kakikata.html" target="_blank" rel="noopener">書き方を別のタブで開く</a>
-      <button id="guidewin" type="button">書き方を小さいウィンドウで開く</button>
+      <a class="lnk" id="guide" href="tsukaikata.html" target="_blank" rel="noopener">使い方を見る</a><span class="tab">別のタブで開きます</span>
     </div>
     <div class="row">
       <label>用紙<select id="paper"><option value="B5">B5</option><option value="A4">A4</option></select></label>
@@ -102,7 +102,7 @@ details code{font-family:"BIZ UDGothic","Noto Sans Mono CJK JP",monospace;backgr
     <p id="stat"></p>
     <ul id="warns"></ul>
     <details>
-      <summary>書き方の決まり（くわしくは「書き方を別のタブで開く」）</summary>
+      <summary>書き方の決まり</summary>
       <table>
         <tr><td>台詞</td><td><code>名前「台詞」</code>　1つの台詞は1行で</td></tr>
         <tr><td>ト書き</td><td>行の頭に <code>◎</code></td></tr>
@@ -351,10 +351,6 @@ $("sample").addEventListener("click", () => { $("src").value = SAMPLE; later(); 
 $("clear").addEventListener("click", () => { $("src").value = ""; later(); $("src").focus(); });
 $("file").addEventListener("change", async e => { const f = e.target.files[0]; if (f) { $("src").value = await f.text(); later(); } e.target.value = ""; });
 $("print").addEventListener("click", () => { try { window.print(); } catch (e) { $("stat").textContent = "このページでは印刷できません。Ctrl+P で印刷してください。"; } });
-$("guidewin").addEventListener("click", () => {
-  const w = window.open("kakikata.html", "daihon-kakikata", "popup,width=440,height=820");
-  if (!w) window.open("kakikata.html", "_blank", "noopener");
-});
 render();
 }
 </script>
